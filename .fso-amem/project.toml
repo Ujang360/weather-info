@@ -1,0 +1,6 @@
+[project]
+name = "ujang-weather-info"
+slug = "ujang-weather-info"
+
+[amem]
+server = "https://amem.flusci.org"
